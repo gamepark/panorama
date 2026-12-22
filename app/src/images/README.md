@@ -69,5 +69,9 @@ Run on the files of June–October 2026, this recipe reproduces the delivered im
   trimmed, at uneven sizes and heights as in the publisher's trailer (red 95 px high, green 150, blue 235,
   yellow 290), all between y = 250 and y = 615 so that a site banner cropping the top and bottom keeps them whole.
 - **Background** (`background.webp`, used by the theme): the same illustration without the balloons.
+- **Option images** (`app/public/options/objectives-*.webp`, declared in `app/public/options/images.json`): one per
+  choice of the `objectives` option, its 3 Objective tokens on a strip of `background.webp`, 800 × 296.
+  `py -3.13 tools/images/options.py <publisher-dir>`. The random choice shows the backs of the 3 colours, which the
+  script cuts from `PAN_Punchboard_Back_*` along the front Diecut mirrored, and shadows like the other objectives.
 - Not delivered on purpose: the backs of the objectives, start tiles and centrepieces, which are never
   shown, and the score pad.

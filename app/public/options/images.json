@@ -18,5 +18,45 @@
     "src": "/options/balloon-yellow.webp",
     "width": 268,
     "height": 311
+  },
+  "option.objectives.1": {
+    "src": "/options/objectives-random.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.objectives.2": {
+    "src": "/options/objectives-first-game.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.objectives.3": {
+    "src": "/options/objectives-animal-festival.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.objectives.4": {
+    "src": "/options/objectives-river-lover.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.objectives.5": {
+    "src": "/options/objectives-long-way-home.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.objectives.6": {
+    "src": "/options/objectives-great-view.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.objectives.7": {
+    "src": "/options/objectives-riverside-roam.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.objectives.8": {
+    "src": "/options/objectives-less-is-more.webp",
+    "width": 800,
+    "height": 296
   }
 }
